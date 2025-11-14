@@ -1,0 +1,401 @@
+customer_name,order_id,order_date,product_name,quantity,line_total,order_total
+Amelia Anderson,153,2024-11-28 12:04:19,Shampoo 64,4,1529.88,1977.27
+Amelia Anderson,153,2024-11-28 12:04:19,VR Headset 67,1,447.39,1977.27
+Amelia Anderson,168,2025-03-31 03:04:19,Desk Lamp 13,4,1535.92,1649.29
+Amelia Anderson,168,2025-03-31 03:04:19,Fitness Tracker 19,1,113.37,1649.29
+Amelia Anderson,86,2025-07-04 15:04:19,Eye Cream 83,5,2461.85,2937.66
+Amelia Anderson,86,2025-07-04 15:04:19,Face Mask Pack 82,1,475.81,2937.66
+Amelia Anderson,80,2025-07-05 00:04:19,Travel Pillow 75,3,885.84,1481.5
+Amelia Anderson,80,2025-07-05 00:04:19,Wireless Charger 49,2,595.66,1481.5
+Amelia Anderson,58,2025-07-08 16:04:19,Shampoo 64,3,1061.64,1634.85
+Amelia Anderson,58,2025-07-08 16:04:19,Tripod 92,3,573.21,1634.85
+Amelia Brown,87,2025-01-18 07:04:19,Electric Kettle 9,5,2229.75,2915.19
+Amelia Brown,87,2025-01-18 07:04:19,Wireless Headphones 98,2,685.44,2915.19
+Amelia Brown,10,2025-01-29 09:04:19,Juicer 97,1,510.54,826.48
+Amelia Brown,10,2025-01-29 09:04:19,Smartphone 99,2,315.94,826.48
+Amelia Brown,23,2025-02-24 13:04:19,Camping Tent 31,1,75.34,931.82
+Amelia Brown,23,2025-02-24 13:04:19,Hiking Backpack 20,2,856.48,931.82
+Amelia Brown,171,2025-03-05 07:04:19,Mechanical Keyboard 7,4,1667.64,2001.96
+Amelia Brown,171,2025-03-05 07:04:19,Noise-Cancel Earbuds 37,4,334.32,2001.96
+Amelia Brown,14,2025-04-04 03:04:19,Noise-Cancel Earbuds 37,3,282.54,653.52
+Amelia Brown,14,2025-04-04 03:04:19,Tripod 92,2,370.98,653.52
+Amelia Brown,129,2025-04-22 04:04:19,Polo Shirt 87,4,1825.24,2070.19
+Amelia Brown,129,2025-04-22 04:04:19,Travel Duffel 48,5,244.95,2070.19
+Amelia Brown,85,2025-05-18 16:04:19,Desk Organizer 70,3,298.98,1565.13
+Amelia Brown,85,2025-05-18 16:04:19,Eye Cream 83,3,1266.15,1565.13
+Amelia Brown,198,2025-06-30 21:04:19,LED Strip Lights 39,5,390.25,1388.41
+Amelia Brown,198,2025-06-30 21:04:19,Travel Pillow 75,3,998.16,1388.41
+Amelia Brown,157,2025-07-24 13:04:19,Wall Art Print 71,3,1029.18,1153.33
+Amelia Brown,157,2025-07-24 13:04:19,Weekender Bag 74,5,124.15,1153.33
+Amelia Brown,83,2025-08-16 17:04:19,Leather Belt 59,5,2450.05,2546.25
+Amelia Brown,83,2025-08-16 17:04:19,Travel Duffel 48,2,96.2,2546.25
+Amelia Brown,67,2025-10-04 10:04:19,Blender 96,1,212.77,311.29
+Amelia Brown,67,2025-10-04 10:04:19,Lipstick 30,1,98.52,311.29
+Amelia Martinez,39,2025-01-17 21:04:19,Mechanical Keyboard 7,3,1275.24,1984.9
+Amelia Martinez,39,2025-01-17 21:04:19,Wall Art Print 71,2,709.66,1984.9
+Amelia Martinez,184,2025-05-09 06:04:19,Polo Shirt 87,3,1327.53,1696.27
+Amelia Martinez,184,2025-05-09 06:04:19,Smartphone 99,2,368.74,1696.27
+Amelia Martinez,62,2025-05-27 03:04:19,Moisturizing Cream 25,2,107.48,968.96
+Amelia Martinez,62,2025-05-27 03:04:19,Studio Microphone 90,2,861.48,968.96
+Amelia Martinez,55,2025-07-09 02:04:19,Moisturizing Cream 25,3,162.84,2089.04
+Amelia Martinez,55,2025-07-09 02:04:19,VR Headset 67,4,1926.2,2089.04
+Amelia Martinez,3,2025-11-01 12:04:19,Casual Sneakers 47,1,90.38,1127.78
+Amelia Martinez,3,2025-11-01 12:04:19,Food Processor 56,3,1037.4,1127.78
+Amelia Martinez,37,2025-11-02 18:04:19,Body Lotion 28,4,133.76,765.51
+Amelia Martinez,37,2025-11-02 18:04:19,Water Bottle 95,5,631.75,765.51
+Ava Garcia,79,2025-03-10 10:04:19,Casual Sneakers 47,1,79.02,349.04
+Ava Garcia,79,2025-03-10 10:04:19,Floor Lamp 72,1,270.02,349.04
+Ava Garcia,114,2025-03-25 19:04:19,Cycling Jersey 78,1,442.27,2151.95
+Ava Garcia,114,2025-03-25 19:04:19,Hiking Backpack 20,4,1709.68,2151.95
+Ava Garcia,65,2025-06-12 09:04:19,Air Fryer 10,3,772.83,2696.63
+Ava Garcia,65,2025-06-12 09:04:19,Beanie Hat 61,4,1923.8,2696.63
+Ava Garcia,100,2025-10-17 04:04:19,Area Rug 45,3,1142.43,2222.33
+Ava Garcia,100,2025-10-17 04:04:19,Throw Blanket 14,5,1079.9,2222.33
+Ava Jackson,93,2025-07-24 11:04:19,Air Fryer 10,3,815.91,1262.21
+Ava Jackson,93,2025-07-24 11:04:19,Espresso Machine 11,1,446.3,1262.21
+Ava Jackson,126,2025-08-01 06:04:19,4K Monitor 5,3,398.49,2448.44
+Ava Jackson,126,2025-08-01 06:04:19,Body Wash 85,5,2049.95,2448.44
+Ava Martinez,180,2024-12-11 07:04:19,Denim Jacket 22,5,585.75,816.79
+Ava Martinez,180,2024-12-11 07:04:19,Drone 68,4,231.04,816.79
+Ava Martinez,179,2025-11-02 09:04:19,Beanie Hat 61,5,2371.05,3298.2
+Ava Martinez,179,2025-11-02 09:04:19,Toiletry Kit 77,3,927.15,3298.2
+Ava Williams,159,2025-01-17 23:04:19,Silk Scarf 58,5,46.55,614.55
+Ava Williams,159,2025-01-17 23:04:19,Stud Earrings 60,5,568.0,614.55
+Ava Williams,103,2025-01-26 12:04:19,Blender 96,4,801.48,2587.88
+Ava Williams,103,2025-01-26 12:04:19,Vacuum Cleaner 12,5,1786.4,2587.88
+Ava Williams,116,2025-07-13 03:04:19,Carry-On Suitcase 76,1,357.81,807.63
+Ava Williams,116,2025-07-13 03:04:19,Portable Charger 36,1,449.82,807.63
+Benjamin Anderson,41,2025-03-24 04:04:19,Electric Kettle 9,4,1733.36,2023.25
+Benjamin Anderson,41,2025-03-24 04:04:19,Resistance Bands 52,1,289.89,2023.25
+Benjamin Anderson,119,2025-07-02 16:04:19,Espresso Machine 11,1,458.02,1458.22
+Benjamin Anderson,119,2025-07-02 16:04:19,Tripod 92,5,1000.2,1458.22
+Benjamin Anderson,173,2025-09-02 06:04:19,Casual Sneakers 47,3,227.58,1936.98
+Benjamin Anderson,173,2025-09-02 06:04:19,Wall Art Print 71,5,1709.4,1936.98
+Benjamin Anderson,131,2025-10-09 04:04:19,Throw Blanket 14,3,610.2,2458.0
+Benjamin Anderson,131,2025-10-09 04:04:19,Wall Art Print 71,5,1847.8,2458.0
+Benjamin Anderson,199,2025-10-21 16:04:19,Graphic T-Shirt 21,3,382.44,947.84
+Benjamin Anderson,199,2025-10-21 16:04:19,Portable SSD 40,4,565.4,947.84
+Charlotte Garcia,127,2025-01-31 18:04:19,Athletic Shorts 89,5,1962.2,2314.98
+Charlotte Garcia,127,2025-01-31 18:04:19,Smartphone 99,2,352.78,2314.98
+Charlotte Garcia,122,2025-04-08 21:04:19,Hiking Backpack 20,1,437.64,652.14
+Charlotte Garcia,122,2025-04-08 21:04:19,Standing Desk 43,2,214.5,652.14
+Charlotte Garcia,146,2025-05-06 18:04:19,Athletic Shorts 89,3,1202.91,2886.76
+Charlotte Garcia,146,2025-05-06 18:04:19,Shampoo 64,5,1683.85,2886.76
+Charlotte Garcia,73,2025-07-19 16:04:19,Weekender Bag 74,3,72.78,984.84
+Charlotte Garcia,73,2025-07-19 16:04:19,Wireless Charger 49,3,912.06,984.84
+Charlotte Garcia,109,2025-08-14 11:04:19,Conditioner 65,3,24.33,276.25
+Charlotte Garcia,109,2025-08-14 11:04:19,Floor Lamp 72,1,251.92,276.25
+Charlotte Gonzalez,78,2025-02-06 21:04:19,Blender 96,4,883.84,1236.46
+Charlotte Gonzalez,78,2025-02-06 21:04:19,Router 38,3,352.62,1236.46
+Charlotte Gonzalez,49,2025-07-29 06:04:19,Espresso Machine 11,4,2019.96,2753.21
+Charlotte Gonzalez,49,2025-07-29 06:04:19,Slow Cooker 57,5,733.25,2753.21
+Charlotte Gonzalez,185,2025-08-26 22:04:19,LED Strip Lights 39,3,270.12,921.08
+Charlotte Gonzalez,185,2025-08-26 22:04:19,Smartphone 99,4,650.96,921.08
+Charlotte Gonzalez,102,2025-11-08 22:04:19,Area Rug 45,2,806.02,2208.77
+Charlotte Gonzalez,102,2025-11-08 22:04:19,Wireless Headphones 1,5,1402.75,2208.77
+Charlotte Thomas,192,2024-12-14 15:04:19,Lipstick 30,1,108.09,269.29
+Charlotte Thomas,192,2024-12-14 15:04:19,Smart Thermostat 69,2,161.2,269.29
+Charlotte Thomas,84,2025-01-04 04:04:19,Foam Roller 53,1,295.63,1212.23
+Charlotte Thomas,84,2025-01-04 04:04:19,Portable Charger 36,2,916.6,1212.23
+Charlotte Thomas,151,2025-05-21 00:04:19,4K Monitor 5,4,538.48,774.38
+Charlotte Thomas,151,2025-05-21 00:04:19,Planter Set 73,5,235.9,774.38
+Charlotte Thomas,164,2025-09-05 21:04:19,Smartphone 99,4,691.64,718.45
+Charlotte Thomas,164,2025-09-05 21:04:19,Weekender Bag 74,1,26.81,718.45
+Charlotte Thomas,34,2025-11-14 04:04:19,Laptop Sleeve 3,3,699.33,1427.69
+Charlotte Thomas,34,2025-11-14 04:04:19,Vacuum Cleaner 12,2,728.36,1427.69
+Emma Jackson,64,2025-01-18 05:04:19,Desk Lamp 13,4,1292.88,1657.16
+Emma Jackson,64,2025-01-18 05:04:19,Standing Desk 43,4,364.28,1657.16
+Emma Jackson,7,2025-03-04 05:04:19,Denim Jacket 22,5,536.95,647.31
+Emma Jackson,7,2025-03-04 05:04:19,Water Bottle 95,1,110.36,647.31
+Emma Jackson,181,2025-03-18 14:04:19,Ceramic Vase 15,3,191.55,918.39
+Emma Jackson,181,2025-03-18 14:04:19,Studio Microphone 90,2,726.84,918.39
+Emma Jackson,51,2025-04-01 07:04:19,Juicer 97,4,2095.4,2736.66
+Emma Jackson,51,2025-04-01 07:04:19,Wireless Headphones 98,2,641.26,2736.66
+Emma Jackson,149,2025-05-14 08:04:19,Face Mask Pack 82,4,1750.8,2174.95
+Emma Jackson,149,2025-05-14 08:04:19,Portable Charger 36,1,424.15,2174.95
+Emma Jackson,128,2025-06-13 00:04:19,Slow Cooker 57,3,508.98,1550.74
+Emma Jackson,128,2025-06-13 00:04:19,Trekking Poles 79,4,1041.76,1550.74
+Emma Johnson,172,2025-01-09 02:04:19,Smart Scale 94,3,485.64,654.48
+Emma Johnson,172,2025-01-09 02:04:19,Smart Watch 34,3,168.84,654.48
+Emma Johnson,6,2025-04-18 22:04:19,Food Processor 56,5,1739.65,3006.21
+Emma Johnson,6,2025-04-18 22:04:19,Travel Pillow 75,4,1266.56,3006.21
+Ethan Brown,36,2025-07-04 21:04:19,Action Camera 33,1,234.28,511.0
+Ethan Brown,36,2025-07-04 21:04:19,Lipstick 30,3,276.72,511.0
+Ethan Brown,11,2025-08-07 03:04:19,Floor Lamp 72,1,252.96,1220.32
+Ethan Brown,11,2025-08-07 03:04:19,Sleeping Bag 32,4,967.36,1220.32
+Ethan Martinez,45,2024-11-16 02:04:19,Athletic Shorts 89,4,1416.68,1958.02
+Ethan Martinez,45,2024-11-16 02:04:19,Toiletry Kit 77,2,541.34,1958.02
+Ethan Martinez,132,2025-04-03 03:04:19,Fitness Tracker 19,1,128.89,846.63
+Ethan Martinez,132,2025-04-03 03:04:19,Food Processor 56,2,717.74,846.63
+Ethan Martinez,48,2025-04-21 08:04:19,Noise-Cancel Earbuds 37,1,86.77,590.65
+Ethan Martinez,48,2025-04-21 08:04:19,Slow Cooker 57,3,503.88,590.65
+Ethan Martinez,25,2025-04-22 16:04:19,Bluetooth Speaker 4,5,2277.9,2811.74
+Ethan Martinez,25,2025-04-22 16:04:19,Portable SSD 40,4,533.84,2811.74
+Ethan Martinez,53,2025-05-02 02:04:19,Body Wash 85,5,2008.15,2379.35
+Ethan Martinez,53,2025-05-02 02:04:19,Noise-Cancel Earbuds 37,4,371.2,2379.35
+Ethan Martinez,104,2025-05-22 22:04:19,Laptop Sleeve 100,5,2013.4,2060.6
+Ethan Martinez,104,2025-05-22 22:04:19,Planter Set 73,1,47.2,2060.6
+Ethan Martinez,191,2025-06-11 09:04:19,Aftershave 62,2,925.54,1894.96
+Ethan Martinez,191,2025-06-11 09:04:19,Sunscreen 84,3,969.42,1894.96
+Ethan Martinez,166,2025-06-28 02:04:19,Hair Dryer 27,3,1088.34,1426.95
+Ethan Martinez,166,2025-06-28 02:04:19,Stud Earrings 60,3,338.61,1426.95
+Ethan Martinez,13,2025-07-16 03:04:19,Juicer 97,3,1527.96,2694.36
+Ethan Martinez,13,2025-07-16 03:04:19,Sleeping Bag 32,5,1166.4,2694.36
+Evelyn Garcia,68,2025-01-05 03:04:19,Athletic Shorts 89,1,336.04,418.97
+Evelyn Garcia,68,2025-01-05 03:04:19,LED Strip Lights 39,1,82.93,418.97
+Evelyn Garcia,26,2025-02-23 15:04:19,Athletic Shorts 89,2,680.34,898.92
+Evelyn Garcia,26,2025-02-23 15:04:19,Basketball 81,3,218.58,898.92
+Evelyn Garcia,161,2025-03-10 00:04:19,Espresso Machine 11,5,2303.0,2549.06
+Evelyn Garcia,161,2025-03-10 00:04:19,Noise-Cancel Earbuds 37,3,246.06,2549.06
+Evelyn Martin,174,2025-04-07 08:04:19,Cookware Set 16,1,168.69,529.56
+Evelyn Martin,174,2025-04-07 08:04:19,Running Shoes 17,3,360.87,529.56
+Evelyn Martin,12,2025-09-14 23:04:19,Ring Light 93,5,569.25,1924.45
+Evelyn Martin,12,2025-09-14 23:04:19,Trekking Poles 79,5,1355.2,1924.45
+Evelyn Martin,136,2025-09-22 05:04:19,Ceramic Vase 15,3,184.47,583.88
+Evelyn Martin,136,2025-09-22 05:04:19,Laptop Sleeve 100,1,399.41,583.88
+Harper Davis,138,2025-03-18 11:04:19,Cutlery Set 55,2,249.78,363.12
+Harper Davis,138,2025-03-18 11:04:19,Router 38,1,113.34,363.12
+Harper Davis,178,2025-04-17 04:04:19,Standing Desk 43,5,475.95,524.9
+Harper Davis,178,2025-04-17 04:04:19,Travel Duffel 48,1,48.95,524.9
+Harper Davis,42,2025-04-18 15:04:19,Cookware Set 16,4,704.04,1909.94
+Harper Davis,42,2025-04-18 15:04:19,Floor Lamp 72,5,1205.9,1909.94
+Harper Davis,115,2025-09-07 03:04:19,Eye Cream 83,5,2170.3,3426.07
+Harper Davis,115,2025-09-07 03:04:19,Face Mask Pack 82,3,1255.77,3426.07
+Harper Gonzalez,24,2025-07-11 11:04:19,Smartphone 99,2,345.0,392.14
+Harper Gonzalez,24,2025-07-11 11:04:19,Travel Duffel 48,1,47.14,392.14
+Harper Gonzalez,106,2025-08-03 16:04:19,Ceramic Vase 15,5,323.65,1372.21
+Harper Gonzalez,106,2025-08-03 16:04:19,Food Processor 56,3,1048.56,1372.21
+Henry Jones,2,2025-01-13 01:04:19,Action Camera 33,1,225.24,280.43
+Henry Jones,2,2025-01-13 01:04:19,Moisturizing Cream 25,1,55.19,280.43
+Henry Jones,170,2025-07-12 04:04:19,Laptop Sleeve 3,5,1223.75,1608.46
+Henry Jones,170,2025-07-12 04:04:19,Shampoo 64,1,384.71,1608.46
+Henry Jones,140,2025-08-24 13:04:19,Beanie Hat 61,4,2047.56,3539.07
+Henry Jones,140,2025-08-24 13:04:19,Gaming Mouse 6,3,1491.51,3539.07
+Henry Jones,95,2025-09-20 02:04:19,Ceramic Vase 15,2,127.98,2227.33
+Henry Jones,95,2025-09-20 02:04:19,Studio Microphone 90,5,2099.35,2227.33
+Henry Martin,143,2024-12-17 11:04:19,4K Monitor 5,2,224.52,463.22
+Henry Martin,143,2024-12-17 11:04:19,Router 38,2,238.7,463.22
+Henry Martin,60,2024-12-19 21:04:19,Bookshelf 44,3,931.17,958.98
+Henry Martin,60,2024-12-19 21:04:19,Conditioner 65,3,27.81,958.98
+Henry Martin,135,2025-11-11 04:04:19,Trekking Poles 79,1,248.61,829.03
+Henry Martin,135,2025-11-11 04:04:19,Wireless Headphones 1,2,580.42,829.03
+Isabella Brown,144,2025-04-22 05:04:19,Beanie Hat 61,2,893.96,1191.35
+Isabella Brown,144,2025-04-22 05:04:19,Desk Organizer 70,3,297.39,1191.35
+Isabella Brown,167,2025-05-10 01:04:19,Travel Duffel 48,3,127.05,1759.6
+Isabella Brown,167,2025-05-10 01:04:19,Wireless Headphones 98,5,1632.55,1759.6
+Isabella Davis,90,2025-02-11 21:04:19,Running Shoes 17,4,478.12,592.92
+Isabella Davis,90,2025-02-11 21:04:19,Water Bottle 95,1,114.8,592.92
+Isabella Davis,134,2025-04-26 16:04:19,Fitness Tracker 19,1,113.29,280.13
+Isabella Davis,134,2025-04-26 16:04:19,Yoga Mat 18,4,166.84,280.13
+Isabella Davis,17,2025-09-05 01:04:19,Winter Coat 46,4,1185.68,2043.02
+Isabella Davis,17,2025-09-05 01:04:19,Wireless Headphones 1,3,857.34,2043.02
+Isabella Garcia,111,2024-11-24 23:04:19,Golf Glove 80,3,807.54,1280.04
+Isabella Garcia,111,2024-11-24 23:04:19,Leather Belt 59,1,472.5,1280.04
+Isabella Garcia,187,2025-05-09 17:04:19,Gaming Mouse 6,1,459.18,819.34
+Isabella Garcia,187,2025-05-09 17:04:19,Noise-Cancel Earbuds 37,4,360.16,819.34
+Isabella Garcia,177,2025-09-26 12:04:19,Bookshelf 44,5,1455.5,3437.15
+Isabella Garcia,177,2025-09-26 12:04:19,Carry-On Suitcase 76,5,1981.65,3437.15
+Isabella Garcia,197,2025-10-22 16:04:19,Aftershave 62,1,419.18,550.1
+Isabella Garcia,197,2025-10-22 16:04:19,Yoga Mat 18,3,130.92,550.1
+Isabella Hernandez,82,2025-10-13 02:04:19,Gaming Mouse 6,4,1749.48,1788.05
+Isabella Hernandez,82,2025-10-13 02:04:19,Yoga Mat 18,1,38.57,1788.05
+Isabella Hernandez,123,2025-10-16 11:04:19,Running Shoes 17,1,114.38,1277.42
+Isabella Hernandez,123,2025-10-16 11:04:19,Toiletry Kit 77,4,1163.04,1277.42
+Isabella Lopez,29,2025-02-13 12:04:19,Sunscreen 84,5,1778.95,3988.15
+Isabella Lopez,29,2025-02-13 12:04:19,Tablet 35,5,2209.2,3988.15
+Isabella Lopez,101,2025-08-29 08:04:19,Eye Cream 83,3,1222.74,3182.54
+Isabella Lopez,101,2025-08-29 08:04:19,Polo Shirt 87,5,1959.8,3182.54
+Isabella Moore,158,2024-12-17 22:04:19,Ring Light 93,4,490.16,1271.6
+Isabella Moore,158,2024-12-17 22:04:19,Tripod 92,4,781.44,1271.6
+Isabella Moore,15,2025-01-23 17:04:19,Athletic Shorts 89,1,363.31,789.97
+Isabella Moore,15,2025-01-23 17:04:19,Hydration Pack 50,2,426.66,789.97
+Isabella Moore,54,2025-04-24 21:04:19,Ceramic Vase 15,4,278.56,452.81
+Isabella Moore,54,2025-04-24 21:04:19,Smartphone 99,1,174.25,452.81
+Isabella Moore,147,2025-06-19 15:04:19,Cycling Jersey 78,5,2266.5,2637.22
+Isabella Moore,147,2025-06-19 15:04:19,Sunglasses 24,1,370.72,2637.22
+Isabella Moore,70,2025-09-23 01:04:19,Camping Tent 31,2,140.82,2051.78
+Isabella Moore,70,2025-09-23 01:04:19,Chino Pants 88,4,1910.96,2051.78
+Isabella Smith,117,2024-12-03 14:04:19,Air Fryer 10,5,1300.25,1389.58
+Isabella Smith,117,2024-12-03 14:04:19,Noise-Cancel Earbuds 37,1,89.33,1389.58
+Isabella Smith,155,2025-02-11 11:04:19,Chino Pants 88,1,445.71,1620.45
+Isabella Smith,155,2025-02-11 11:04:19,Vacuum Cleaner 12,3,1174.74,1620.45
+Isabella Smith,31,2025-03-19 03:04:19,Graphic Hoodie 86,4,1609.52,2673.8
+Isabella Smith,31,2025-03-19 03:04:19,Trekking Poles 79,4,1064.28,2673.8
+Isabella Smith,72,2025-05-10 07:04:19,Cutlery Set 55,3,347.22,1685.58
+Isabella Smith,72,2025-05-10 07:04:19,Face Mask Pack 82,3,1338.36,1685.58
+Isabella Smith,120,2025-06-27 05:04:19,Graphic T-Shirt 21,3,360.12,1164.36
+Isabella Smith,120,2025-06-27 05:04:19,Trekking Poles 79,3,804.24,1164.36
+James Taylor,35,2025-05-22 04:04:19,Area Rug 45,5,1812.75,2085.99
+James Taylor,35,2025-05-22 04:04:19,Drone 68,4,273.24,2085.99
+James Taylor,112,2025-06-08 05:04:19,Cycling Helmet 51,3,359.43,608.89
+James Taylor,112,2025-06-08 05:04:19,Portable SSD 40,2,249.46,608.89
+James Taylor,118,2025-08-25 12:04:19,Silk Scarf 58,2,18.54,125.86
+James Taylor,118,2025-08-25 12:04:19,Weekender Bag 74,4,107.32,125.86
+James Taylor,61,2025-09-07 10:04:19,Hiking Backpack 20,5,2145.85,2174.98
+James Taylor,61,2025-09-07 10:04:19,Silk Scarf 58,3,29.13,2174.98
+Liam Brown,194,2025-01-07 23:04:19,Eye Cream 83,2,963.12,3465.57
+Liam Brown,194,2025-01-07 23:04:19,Leather Belt 59,5,2502.45,3465.57
+Liam Brown,27,2025-01-15 07:04:19,Area Rug 45,4,1549.48,1631.53
+Liam Brown,27,2025-01-15 07:04:19,Smart Thermostat 69,1,82.05,1631.53
+Liam Brown,50,2025-03-22 13:04:19,Lipstick 30,5,507.9,984.14
+Liam Brown,50,2025-03-22 13:04:19,Polo Shirt 87,1,476.24,984.14
+Logan Jackson,20,2024-11-27 15:04:19,Stud Earrings 60,4,426.76,499.82
+Logan Jackson,20,2024-11-27 15:04:19,Yoga Mat 18,2,73.06,499.82
+Logan Jackson,4,2025-01-17 12:04:19,Conditioner 65,4,34.24,447.52
+Logan Jackson,4,2025-01-17 12:04:19,Portable SSD 40,3,413.28,447.52
+Logan Jackson,148,2025-04-14 22:04:19,Cycling Jersey 78,4,1765.12,2519.48
+Logan Jackson,148,2025-04-14 22:04:19,Tripod 92,4,754.36,2519.48
+Logan Jackson,107,2025-04-20 14:04:19,Cycling Helmet 51,1,114.39,1037.85
+Logan Jackson,107,2025-04-20 14:04:19,Toiletry Kit 77,3,923.46,1037.85
+Logan Jackson,74,2025-06-04 21:04:19,Chino Pants 88,4,1882.72,1937.57
+Logan Jackson,74,2025-06-04 21:04:19,Planter Set 73,1,54.85,1937.57
+Logan Jackson,99,2025-06-19 12:04:19,Noise-Cancel Earbuds 37,3,254.19,1669.54
+Logan Jackson,99,2025-06-19 12:04:19,Toiletry Kit 77,5,1415.35,1669.54
+Logan Jackson,92,2025-08-07 22:04:19,Bluetooth Speaker 4,4,1733.92,2228.76
+Logan Jackson,92,2025-08-07 22:04:19,Eye Cream 83,1,494.84,2228.76
+Logan Jackson,163,2025-09-30 12:04:19,Bookshelf 44,1,310.66,357.1
+Logan Jackson,163,2025-09-30 12:04:19,Planter Set 73,1,46.44,357.1
+Logan Jackson,19,2025-10-28 01:04:19,Running Shoes 17,4,484.4,1040.7
+Logan Jackson,19,2025-10-28 01:04:19,Stud Earrings 60,5,556.3,1040.7
+Logan Smith,88,2025-05-01 17:04:19,Portable Charger 36,5,2202.15,2799.17
+Logan Smith,88,2025-05-01 17:04:19,Wireless Headphones 1,2,597.02,2799.17
+Logan Smith,96,2025-06-13 23:04:19,BBQ Grill 54,3,328.83,628.74
+Logan Smith,96,2025-06-13 23:04:19,Resistance Bands 52,1,299.91,628.74
+Logan Thomas,28,2024-11-21 02:04:19,Food Processor 56,4,1405.92,2089.56
+Logan Thomas,28,2024-11-21 02:04:19,Throw Blanket 14,3,683.64,2089.56
+Logan Thomas,124,2025-01-19 10:04:19,Eye Cream 83,1,437.6,1955.6
+Logan Thomas,124,2025-01-19 10:04:19,Vacuum Cleaner 12,4,1518.0,1955.6
+Logan Thomas,196,2025-04-15 07:04:19,Leather Wallet 23,4,1236.8,2564.8
+Logan Thomas,196,2025-04-15 07:04:19,Trekking Poles 79,5,1328.0,2564.8
+Logan Thomas,176,2025-07-15 05:04:19,Cycling Jersey 78,5,2278.2,4275.7
+Logan Thomas,176,2025-07-15 05:04:19,Hiking Backpack 20,5,1997.5,4275.7
+Logan Thomas,16,2025-08-19 03:04:19,Hair Dryer 27,5,1842.5,3344.9
+Logan Thomas,16,2025-08-19 03:04:19,USB-C Hub 8,4,1502.4,3344.9
+Logan Thomas,66,2025-10-26 06:04:19,Basketball 81,1,69.69,698.05
+Logan Thomas,66,2025-10-26 06:04:19,Photo Printer 41,4,628.36,698.05
+Lucas Martinez,63,2024-12-06 23:04:19,Webcam 91,4,601.84,1200.36
+Lucas Martinez,63,2024-12-06 23:04:19,Wireless Charger 49,2,598.52,1200.36
+Lucas Martinez,110,2024-12-23 23:04:19,Cutlery Set 55,4,513.24,616.0
+Lucas Martinez,110,2024-12-23 23:04:19,Weekender Bag 74,4,102.76,616.0
+Lucas Martinez,169,2025-03-21 18:04:19,Ring Light 93,2,230.12,305.6
+Lucas Martinez,169,2025-03-21 18:04:19,Weekender Bag 74,3,75.48,305.6
+Lucas Martinez,195,2025-04-02 19:04:19,Graphic T-Shirt 21,2,221.74,629.5
+Lucas Martinez,195,2025-04-02 19:04:19,Standing Desk 43,4,407.76,629.5
+Lucas Martinez,21,2025-04-30 23:04:19,Juicer 97,1,480.74,2243.06
+Lucas Martinez,21,2025-04-30 23:04:19,Portable Charger 36,4,1762.32,2243.06
+Lucas Martinez,190,2025-05-03 11:04:19,Chino Pants 88,5,2417.4,3062.38
+Lucas Martinez,190,2025-05-03 11:04:19,Desk Lamp 13,2,644.98,3062.38
+Lucas Martinez,30,2025-06-26 12:04:19,Office Chair 42,1,317.92,1210.98
+Lucas Martinez,30,2025-06-26 12:04:19,Tablet 35,2,893.06,1210.98
+Lucas Martinez,137,2025-10-08 08:04:19,Ceramic Vase 15,1,66.61,1998.01
+Lucas Martinez,137,2025-10-08 08:04:19,Electric Kettle 9,4,1931.4,1998.01
+Lucas Martinez,182,2025-11-02 19:04:19,Conditioner 65,5,48.1,505.3
+Lucas Martinez,182,2025-11-02 19:04:19,Laptop Sleeve 100,1,457.2,505.3
+Mason Jones,145,2024-12-09 09:04:19,Cookware Set 16,4,722.96,1963.61
+Mason Jones,145,2024-12-09 09:04:19,Tablet 35,3,1240.65,1963.61
+Mason Jones,108,2025-01-23 21:04:19,Cookware Set 16,4,644.68,977.14
+Mason Jones,108,2025-01-23 21:04:19,Office Chair 42,1,332.46,977.14
+Mason Jones,121,2025-05-07 10:04:19,Basketball 81,1,68.88,1189.17
+Mason Jones,121,2025-05-07 10:04:19,Mechanical Keyboard 7,3,1120.29,1189.17
+Mason Jones,91,2025-05-19 05:04:19,Silk Scarf 58,5,43.65,1091.15
+Mason Jones,91,2025-05-19 05:04:19,Throw Blanket 14,5,1047.5,1091.15
+Mason Jones,130,2025-05-29 05:04:19,BBQ Grill 54,2,225.0,488.94
+Mason Jones,130,2025-05-29 05:04:19,Graphic T-Shirt 21,2,263.94,488.94
+Mason Lopez,193,2024-12-03 01:04:19,Blender 96,1,194.09,1499.69
+Mason Lopez,193,2024-12-03 01:04:19,Sunglasses 24,3,1305.6,1499.69
+Mason Lopez,89,2025-01-10 10:04:19,Running Shoes 17,3,377.43,1313.07
+Mason Lopez,89,2025-01-10 10:04:19,Smartphone 2,2,935.64,1313.07
+Mason Lopez,160,2025-01-20 02:04:19,Cookware Set 16,2,321.4,2108.6
+Mason Lopez,160,2025-01-20 02:04:19,USB-C Hub 8,5,1787.2,2108.6
+Mason Lopez,125,2025-03-03 23:04:19,Moisturizing Cream 25,2,98.64,1385.43
+Mason Lopez,125,2025-03-03 23:04:19,Perfume 29,3,1286.79,1385.43
+Mason Lopez,32,2025-07-21 19:04:19,Bookshelf 44,3,884.82,1057.41
+Mason Lopez,32,2025-07-21 19:04:19,Smart Watch 34,3,172.59,1057.41
+Mason Lopez,1,2025-09-07 21:04:19,Throw Blanket 14,4,860.04,1697.19
+Mason Lopez,1,2025-09-07 21:04:19,Toiletry Kit 77,3,837.15,1697.19
+Mason Lopez,52,2025-09-10 02:04:19,Beanie Hat 61,3,1448.55,2564.31
+Mason Lopez,52,2025-09-10 02:04:19,Vacuum Cleaner 12,3,1115.76,2564.31
+Mason Lopez,139,2025-10-21 10:04:19,Casual Sneakers 47,5,415.25,483.02
+Mason Lopez,139,2025-10-21 10:04:19,Drone 68,1,67.77,483.02
+Mason Martin,59,2025-07-13 20:04:19,Fitness Tracker 19,5,592.65,1888.41
+Mason Martin,59,2025-07-13 20:04:19,Wall Art Print 71,4,1295.76,1888.41
+Mason Martinez,98,2025-01-20 06:04:19,Carry-On Suitcase 76,5,1796.2,2046.83
+Mason Martinez,98,2025-01-20 06:04:19,Floor Lamp 72,1,250.63,2046.83
+Mason Martinez,175,2025-01-26 19:04:19,Gaming Console 66,5,695.5,984.47
+Mason Martinez,175,2025-01-26 19:04:19,Resistance Bands 52,1,288.97,984.47
+Mason Martinez,97,2025-02-01 10:04:19,Electric Kettle 9,1,435.15,832.54
+Mason Martinez,97,2025-02-01 10:04:19,Vacuum Cleaner 12,1,397.39,832.54
+Mason Martinez,69,2025-06-22 17:04:19,Drone 68,5,322.0,853.98
+Mason Martinez,69,2025-06-22 17:04:19,Foam Roller 53,2,531.98,853.98
+Mason Martinez,152,2025-06-29 15:04:19,Drone 68,3,177.09,295.05
+Mason Martinez,152,2025-06-29 15:04:19,Yoga Mat 18,3,117.96,295.05
+Mason Williams,75,2025-03-12 08:04:19,Face Mask Pack 82,2,923.08,1745.06
+Mason Williams,75,2025-03-12 08:04:19,Perfume 29,2,821.98,1745.06
+Mason Williams,156,2025-04-16 18:04:19,Casual Sneakers 47,2,153.3,477.58
+Mason Williams,156,2025-04-16 18:04:19,Gaming Console 66,2,324.28,477.58
+Mason Williams,77,2025-05-01 12:04:19,Facial Serum 26,3,647.97,1261.67
+Mason Williams,77,2025-05-01 12:04:19,Leather Wallet 23,2,613.7,1261.67
+Mason Williams,46,2025-11-09 03:04:19,Chino Pants 88,3,1400.1,1915.4
+Mason Williams,46,2025-11-09 03:04:19,Lipstick 30,5,515.3,1915.4
+Mia Moore,56,2024-12-10 19:04:19,Running Shoes 17,4,439.64,1462.76
+Mia Moore,56,2024-12-10 19:04:19,Wall Art Print 71,3,1023.12,1462.76
+Mia Moore,8,2025-03-15 10:04:19,Facial Serum 26,2,470.9,1197.14
+Mia Moore,8,2025-03-15 10:04:19,Perfume 29,2,726.24,1197.14
+Mia Moore,40,2025-07-23 16:04:19,Noise-Cancel Earbuds 37,3,245.43,352.27
+Mia Moore,40,2025-07-23 16:04:19,Weekender Bag 74,4,106.84,352.27
+Mia Moore,105,2025-09-26 14:04:19,Slow Cooker 57,4,634.96,2305.48
+Mia Moore,105,2025-09-26 14:04:19,Tablet 35,4,1670.52,2305.48
+Noah Jackson,154,2025-11-10 03:04:19,Noise-Cancel Earbuds 37,2,186.96,1221.28
+Noah Jackson,154,2025-11-10 03:04:19,Trekking Poles 79,4,1034.32,1221.28
+Noah Wilson,113,2025-01-12 05:04:19,Laptop Sleeve 100,2,831.94,986.14
+Noah Wilson,113,2025-01-12 05:04:19,Moisturizing Cream 25,3,154.2,986.14
+Noah Wilson,71,2025-03-25 03:04:19,Graphic Hoodie 86,4,1624.64,3765.69
+Noah Wilson,71,2025-03-25 03:04:19,Smartphone 2,5,2141.05,3765.69
+Noah Wilson,200,2025-04-15 00:04:19,Perfume 29,4,1493.84,1689.49
+Noah Wilson,200,2025-04-15 00:04:19,Yoga Mat 18,5,195.65,1689.49
+Noah Wilson,162,2025-04-19 08:04:19,Conditioner 65,5,41.3,812.94
+Noah Wilson,162,2025-04-19 08:04:19,Vacuum Cleaner 12,2,771.64,812.94
+Noah Wilson,5,2025-06-18 10:04:19,Blender 96,3,595.32,1481.28
+Noah Wilson,5,2025-06-18 10:04:19,Polo Shirt 87,2,885.96,1481.28
+Noah Wilson,47,2025-06-19 16:04:19,Eye Cream 83,2,822.8,1690.94
+Noah Wilson,47,2025-06-19 16:04:19,Perfume 29,2,868.14,1690.94
+Noah Wilson,165,2025-08-20 22:04:19,Aftershave 62,4,1689.6,1932.43
+Noah Wilson,165,2025-08-20 22:04:19,Sleeping Bag 32,1,242.83,1932.43
+Noah Wilson,57,2025-09-21 20:04:19,Portable SSD 40,1,137.7,464.0
+Noah Wilson,57,2025-09-21 20:04:19,Wall Art Print 71,1,326.3,464.0
+Noah Wilson,76,2025-10-10 14:04:19,4K Monitor 5,2,226.8,1012.5
+Noah Wilson,76,2025-10-10 14:04:19,Slow Cooker 57,5,785.7,1012.5
+Olivia Davis,33,2025-02-19 15:04:19,Foam Roller 53,2,591.3,1056.78
+Olivia Davis,33,2025-02-19 15:04:19,Ring Light 93,4,465.48,1056.78
+Olivia Davis,183,2025-03-01 06:04:19,Aftershave 62,2,873.38,3032.13
+Olivia Davis,183,2025-03-01 06:04:19,Body Wash 85,5,2158.75,3032.13
+Olivia Davis,43,2025-05-28 03:04:19,Carry-On Suitcase 76,5,1696.0,2028.52
+Olivia Davis,43,2025-05-28 03:04:19,LED Strip Lights 39,4,332.52,2028.52
+Olivia Davis,38,2025-09-15 22:04:19,Moisturizing Cream 25,2,103.02,403.11
+Olivia Davis,38,2025-09-15 22:04:19,Router 38,3,300.09,403.11
+Sophia Anderson,9,2024-12-22 03:04:19,Basketball 81,2,142.12,249.28
+Sophia Anderson,9,2024-12-22 03:04:19,Weekender Bag 74,4,107.16,249.28
+Sophia Anderson,81,2025-08-28 23:04:19,Eye Cream 83,4,1947.24,2359.4
+Sophia Anderson,81,2025-08-28 23:04:19,Perfume 29,1,412.16,2359.4
+Sophia Anderson,94,2025-10-05 07:04:19,Office Chair 42,5,1594.95,2449.31
+Sophia Anderson,94,2025-10-05 07:04:19,Tripod 92,4,854.36,2449.31
+Sophia Gonzalez,133,2024-11-28 02:04:19,Conditioner 65,1,8.65,369.19
+Sophia Gonzalez,133,2024-11-28 02:04:19,Cycling Helmet 51,3,360.54,369.19
+Sophia Gonzalez,141,2024-12-19 00:04:19,Body Wash 85,3,1230.6,1418.35
+Sophia Gonzalez,141,2024-12-19 00:04:19,Smart Scale 94,1,187.75,1418.35
+Sophia Gonzalez,142,2025-08-20 23:04:19,Chino Pants 88,4,1811.72,3737.16
+Sophia Gonzalez,142,2025-08-20 23:04:19,Laptop Sleeve 100,4,1925.44,3737.16
+Sophia Gonzalez,186,2025-08-28 12:04:19,Cookware Set 16,4,743.96,1195.96
+Sophia Gonzalez,186,2025-08-28 12:04:19,Noise-Cancel Earbuds 37,5,452.0,1195.96
+Sophia Moore,44,2025-01-03 19:04:19,Body Wash 85,2,894.5,944.29
+Sophia Moore,44,2025-01-03 19:04:19,Smart Watch 34,1,49.79,944.29
+Sophia Moore,188,2025-07-17 19:04:19,Smart Thermostat 69,5,425.85,1198.05
+Sophia Moore,188,2025-07-17 19:04:19,Tablet 35,2,772.2,1198.05
+Sophia Moore,22,2025-08-17 14:04:19,Perfume 29,1,423.86,776.03
+Sophia Moore,22,2025-08-17 14:04:19,Sunscreen 84,1,352.17,776.03
+Sophia Moore,18,2025-08-21 08:04:19,Nail Polish 63,3,246.03,638.4
+Sophia Moore,18,2025-08-21 08:04:19,Perfume 29,1,392.37,638.4
+Sophia Moore,189,2025-09-10 20:04:19,Graphic Hoodie 86,2,684.68,2617.13
+Sophia Moore,189,2025-09-10 20:04:19,Mechanical Keyboard 7,5,1932.45,2617.13
+Sophia Moore,150,2025-10-27 18:04:19,Cycling Jersey 78,1,447.84,877.12
+Sophia Moore,150,2025-10-27 18:04:19,Fitness Tracker 19,4,429.28,877.12

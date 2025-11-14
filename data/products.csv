@@ -1,0 +1,101 @@
+id,name,category_id,price,stock
+1,Wireless Headphones 1,2,271.99,398
+2,Smartphone 2,5,459.65,306
+3,Laptop Sleeve 3,3,246.86,57
+4,Bluetooth Speaker 4,3,439.97,425
+5,4K Monitor 5,3,123.53,123
+6,Gaming Mouse 6,5,473.74,43
+7,Mechanical Keyboard 7,4,408.93,500
+8,USB-C Hub 8,5,384.09,65
+9,Electric Kettle 9,4,473.69,84
+10,Air Fryer 10,3,266.2,310
+11,Espresso Machine 11,4,482.36,475
+12,Vacuum Cleaner 12,5,378.86,353
+13,Desk Lamp 13,2,357.91,204
+14,Throw Blanket 14,3,221.86,264
+15,Ceramic Vase 15,4,64.9,115
+16,Cookware Set 16,1,172.35,301
+17,Running Shoes 17,5,118.91,112
+18,Yoga Mat 18,1,40.14,323
+19,Fitness Tracker 19,1,118.33,463
+20,Hiking Backpack 20,1,430.52,36
+21,Graphic T-Shirt 21,5,122.81,342
+22,Denim Jacket 22,4,111.05,67
+23,Leather Wallet 23,5,290.22,124
+24,Sunglasses 24,4,404.71,97
+25,Moisturizing Cream 25,1,52.98,220
+26,Facial Serum 26,3,214.67,239
+27,Hair Dryer 27,1,338.32,330
+28,Body Lotion 28,1,35.0,372
+29,Perfume 29,3,401.29,55
+30,Lipstick 30,2,99.84,274
+31,Camping Tent 31,4,74.39,93
+32,Sleeping Bag 32,3,234.0,447
+33,Action Camera 33,1,224.35,441
+34,Smart Watch 34,5,53.46,333
+35,Tablet 35,5,418.83,496
+36,Portable Charger 36,1,463.55,434
+37,Noise-Cancel Earbuds 37,2,87.32,248
+38,Router 38,4,110.8,205
+39,LED Strip Lights 39,1,86.5,1
+40,Portable SSD 40,4,136.28,401
+41,Photo Printer 41,4,146.2,356
+42,Office Chair 42,5,332.63,249
+43,Standing Desk 43,2,99.0,111
+44,Bookshelf 44,1,291.69,277
+45,Area Rug 45,1,375.25,29
+46,Winter Coat 46,1,294.17,257
+47,Casual Sneakers 47,5,82.93,491
+48,Travel Duffel 48,5,44.66,95
+49,Wireless Charger 49,1,299.54,345
+50,Hydration Pack 50,2,204.87,482
+51,Cycling Helmet 51,5,126.88,304
+52,Resistance Bands 52,1,311.59,214
+53,Foam Roller 53,5,284.79,161
+54,BBQ Grill 54,3,106.11,366
+55,Cutlery Set 55,3,123.15,202
+56,Food Processor 56,2,337.49,153
+57,Slow Cooker 57,4,161.51,384
+58,Silk Scarf 58,1,9.61,318
+59,Leather Belt 59,5,498.07,37
+60,Stud Earrings 60,5,110.51,135
+61,Beanie Hat 61,2,466.96,451
+62,Aftershave 62,1,440.24,189
+63,Nail Polish 63,3,83.08,426
+64,Shampoo 64,5,353.25,313
+65,Conditioner 65,5,8.87,418
+66,Gaming Console 66,5,153.19,339
+67,VR Headset 67,1,469.77,68
+68,Drone 68,3,62.14,54
+69,Smart Thermostat 69,5,81.95,144
+70,Desk Organizer 70,5,109.26,175
+71,Wall Art Print 71,2,345.31,436
+72,Floor Lamp 72,3,255.18,128
+73,Planter Set 73,1,50.69,216
+74,Weekender Bag 74,3,26.82,170
+75,Travel Pillow 75,2,320.37,134
+76,Carry-On Suitcase 76,2,371.91,282
+77,Toiletry Kit 77,4,282.65,57
+78,Cycling Jersey 78,1,472.8,353
+79,Trekking Poles 79,2,275.07,427
+80,Golf Glove 80,3,293.34,75
+81,Basketball 81,4,68.09,157
+82,Face Mask Pack 82,3,450.0,407
+83,Eye Cream 83,1,449.97,107
+84,Sunscreen 84,2,335.13,181
+85,Body Wash 85,5,442.65,208
+86,Graphic Hoodie 86,5,375.99,473
+87,Polo Shirt 87,2,432.98,499
+88,Chino Pants 88,2,441.3,12
+89,Athletic Shorts 89,2,369.6,170
+90,Studio Microphone 90,4,402.11,442
+91,Webcam 91,2,137.07,403
+92,Tripod 92,1,194.36,19
+93,Ring Light 93,4,115.1,418
+94,Smart Scale 94,4,178.08,420
+95,Water Bottle 95,2,115.35,337
+96,Blender 96,2,202.24,142
+97,Juicer 97,1,483.61,142
+98,Wireless Headphones 98,3,322.53,204
+99,Smartphone 99,5,168.92,14
+100,Laptop Sleeve 100,1,439.13,133
